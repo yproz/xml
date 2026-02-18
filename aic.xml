@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <product>
+    <name><![CDATA[AIC XJ1-41081-02]]></name>
+    <link><![CDATA[https://example.org/product/1000515013]]></link>
+    <price>5559.12</price>
+    <image><![CDATA[https://connector.b2b.ocs.ru/api/v2/files/mediumimages/9421a53c-e296-4c2a-9c0d-413d137097ba.jpg]]></image>
+    <category_full><![CDATA[Disk shelves for storage systems]]></category_full>
+    <manufacturer><![CDATA[AIC]]></manufacturer>
+    <model><![CDATA[XJ1-41081-02]]></model>
+    <mpn><![CDATA[XJ1-41081-02]]></mpn>
+    <ean></ean>
+    <in_stock>13</in_stock>
+    <weight>40.00</weight>
+    <length></length>
+    <width>0.62</width>
+    <height>0.53</height>
+    <delivery_cost_riga>4.99</delivery_cost_riga>
+    <delivery_latvija>4.99</delivery_latvija>
+    <delivery_venipak>3.9</delivery_venipak>
+    <delivery_days_riga>9</delivery_days_riga>
+    <delivery_days_latvija>9</delivery_days_latvija>
+    <delivery_days_riga_text><![CDATA[3-9 d.d.]]></delivery_days_riga_text>
+    <delivery_days_latvija_text><![CDATA[3-9 d.d.]]></delivery_days_latvija_text>
+  </product>
+  <product>
+    <name><![CDATA[AIC XJ1-40244-02]]></name>
+    <link><![CDATA[https://example.org/product/1000658176]]></link>
+    <price>1935.38</price>
+    <image><![CDATA[https://connector.b2b.ocs.ru/api/v2/files/mediumimages/fd49784e-9425-4e04-aea2-f6413497debe.webp]]></image>
+    <category_full><![CDATA[Disk shelves for storage systems]]></category_full>
+    <manufacturer><![CDATA[AIC]]></manufacturer>
+    <model><![CDATA[XJ1-40244-02]]></model>
+    <mpn><![CDATA[XJ1-40244-02]]></mpn>
+    <ean></ean>
+    <in_stock>7</in_stock>
+    <weight>28.00</weight>
+    <length>38.60</length>
+    <width>43.80</width>
+    <height>17.40</height>
+    <delivery_cost_riga>4.99</delivery_cost_riga>
+    <delivery_latvija>4.99</delivery_latvija>
+    <delivery_venipak>3.9</delivery_venipak>
+    <delivery_days_riga>9</delivery_days_riga>
+    <delivery_days_latvija>9</delivery_days_latvija>
+    <delivery_days_riga_text><![CDATA[3-9 d.d.]]></delivery_days_riga_text>
+    <delivery_days_latvija_text><![CDATA[3-9 d.d.]]></delivery_days_latvija_text>
+  </product>
+  <product>
+    <name><![CDATA[AIC XJ1-40782-01]]></name>
+    <link><![CDATA[https://example.org/product/1000718186]]></link>
+    <price>5278.31</price>
+    <image><![CDATA[https://connector.b2b.ocs.ru/api/v2/files/mediumimages/956557e5-6ef4-40d7-9fd3-0788f91d57eb.jpg]]></image>
+    <category_full><![CDATA[Disk shelves for storage systems]]></category_full>
+    <manufacturer><![CDATA[AIC]]></manufacturer>
+    <model><![CDATA[XJ1-40782-01]]></model>
+    <mpn><![CDATA[XJ1-40782-01]]></mpn>
+    <ean></ean>
+    <in_stock>3</in_stock>
+    <weight>45.00</weight>
+    <length></length>
+    <width>0.62</width>
+    <height>0.42</height>
+    <delivery_cost_riga>4.99</delivery_cost_riga>
+    <delivery_latvija>4.99</delivery_latvija>
+    <delivery_venipak>3.9</delivery_venipak>
+    <delivery_days_riga>9</delivery_days_riga>
+    <delivery_days_latvija>9</delivery_days_latvija>
+    <delivery_days_riga_text><![CDATA[3-9 d.d.]]></delivery_days_riga_text>
+    <delivery_days_latvija_text><![CDATA[3-9 d.d.]]></delivery_days_latvija_text>
+  </product>
+  <product>
+    <name><![CDATA[AIC XJ1-20247-02]]></name>
+    <link><![CDATA[https://example.org/product/1000817546]]></link>
+    <price>2674.35</price>
+    <image><![CDATA[https://connector.b2b.ocs.ru/api/v2/files/mediumimages/f27ace84-d880-46ee-b5cb-9835522784d0.jpg]]></image>
+    <category_full><![CDATA[Disk shelves for storage systems]]></category_full>
+    <manufacturer><![CDATA[AIC]]></manufacturer>
+    <model><![CDATA[XJ1-20247-02]]></model>
+    <mpn><![CDATA[XJ1-20247-02]]></mpn>
+    <ean></ean>
+    <in_stock>2</in_stock>
+    <weight>20.05</weight>
+    <length>34.50</length>
+    <width>43.80</width>
+    <height>8.80</height>
+    <delivery_cost_riga>4.99</delivery_cost_riga>
+    <delivery_latvija>4.99</delivery_latvija>
+    <delivery_venipak>3.9</delivery_venipak>
+    <delivery_days_riga>9</delivery_days_riga>
+    <delivery_days_latvija>9</delivery_days_latvija>
+    <delivery_days_riga_text><![CDATA[3-9 d.d.]]></delivery_days_riga_text>
+    <delivery_days_latvija_text><![CDATA[3-9 d.d.]]></delivery_days_latvija_text>
+  </product>
+  <product>
+    <name><![CDATA[AIC BMB2DPR0001A]]></name>
+    <link><![CDATA[https://example.org/product/1000819793]]></link>
+    <price>924.76</price>
+    <image><![CDATA[https://connector.b2b.ocs.ru/api/v2/files/mediumimages/87bbf859-fc25-404b-9af2-4e3d9540f7f5.png]]></image>
+    <category_full><![CDATA[Server motherboards]]></category_full>
+    <manufacturer><![CDATA[AIC]]></manufacturer>
+    <model><![CDATA[BMB2DPR0001A]]></model>
+    <mpn><![CDATA[BMB2DPR0001A]]></mpn>
+    <ean></ean>
+    <in_stock>18</in_stock>
+    <weight>1.80</weight>
+    <length></length>
+    <width>0.33</width>
+    <height>0.04</height>
+    <delivery_cost_riga>4.99</delivery_cost_riga>
+    <delivery_latvija>4.99</delivery_latvija>
+    <delivery_venipak>3.9</delivery_venipak>
+    <delivery_days_riga>9</delivery_days_riga>
+    <delivery_days_latvija>9</delivery_days_latvija>
+    <delivery_days_riga_text><![CDATA[3-9 d.d.]]></delivery_days_riga_text>
+    <delivery_days_latvija_text><![CDATA[3-9 d.d.]]></delivery_days_latvija_text>
+  </product>
+  <product>
+    <name><![CDATA[AIC XP1-S201VA02]]></name>
+    <link><![CDATA[https://example.org/product/1000828127]]></link>
+    <price>2988.23</price>
+    <image><![CDATA[https://connector.b2b.ocs.ru/api/v2/files/mediumimages/741c077a-e7bc-49a6-80a5-189716acf6a2.png]]></image>
+    <category_full><![CDATA[Server platforms]]></category_full>
+    <manufacturer><![CDATA[AIC]]></manufacturer>
+    <model><![CDATA[XP1-S201VA02]]></model>
+    <mpn><![CDATA[XP1-S201VA02]]></mpn>
+    <ean></ean>
+    <in_stock>5</in_stock>
+    <weight>31.00</weight>
+    <length></length>
+    <width>0.62</width>
+    <height>0.32</height>
+    <delivery_cost_riga>4.99</delivery_cost_riga>
+    <delivery_latvija>4.99</delivery_latvija>
+    <delivery_venipak>3.9</delivery_venipak>
+    <delivery_days_riga>9</delivery_days_riga>
+    <delivery_days_latvija>9</delivery_days_latvija>
+    <delivery_days_riga_text><![CDATA[3-9 d.d.]]></delivery_days_riga_text>
+    <delivery_days_latvija_text><![CDATA[3-9 d.d.]]></delivery_days_latvija_text>
+  </product>
+  <product>
+    <name><![CDATA[AIC XP1-S202VA02]]></name>
+    <link><![CDATA[https://example.org/product/1000828129]]></link>
+    <price>3166.99</price>
+    <image><![CDATA[https://connector.b2b.ocs.ru/api/v2/files/mediumimages/d5e9ae4d-3992-4e72-a914-c4ce0f2f9701.png]]></image>
+    <category_full><![CDATA[Server platforms]]></category_full>
+    <manufacturer><![CDATA[AIC]]></manufacturer>
+    <model><![CDATA[XP1-S202VA02]]></model>
+    <mpn><![CDATA[XP1-S202VA02]]></mpn>
+    <ean></ean>
+    <in_stock>5</in_stock>
+    <weight>31.00</weight>
+    <length></length>
+    <width>0.62</width>
+    <height>0.32</height>
+    <delivery_cost_riga>4.99</delivery_cost_riga>
+    <delivery_latvija>4.99</delivery_latvija>
+    <delivery_venipak>3.9</delivery_venipak>
+    <delivery_days_riga>9</delivery_days_riga>
+    <delivery_days_latvija>9</delivery_days_latvija>
+    <delivery_days_riga_text><![CDATA[3-9 d.d.]]></delivery_days_riga_text>
+    <delivery_days_latvija_text><![CDATA[3-9 d.d.]]></delivery_days_latvija_text>
+  </product>
+</root>
